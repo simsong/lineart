@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title> Line Art </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="google"   content="notranslate"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://cdn.rawgit.com/Chalarangelo/mini.css/v3.0.1/dist/mini-default.min.css">
+    <script type="text/javascript" charset="utf8" src="./jquery.js"></script>
+  </head>
+
+  <canvas id='c1' width='256' height='256'>
+  </canvas>
+  <script type='module'>
+   // This demo draws three dragable objects and adds some text.
+   import { CanvasController, CanvasItem, Marker, WebImage } from "./canvas_controller.js";
+   import { run } from "./lines.js";
+   run('c1');
+  </script>
+</body>
